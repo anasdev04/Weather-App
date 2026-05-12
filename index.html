@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="weather-card">
+
+      <div class="circle"></div>
+      <div class="circle"></div>
+
+      <h1>Weather App</h1>
+
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter City">
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="weather-info">
+
+        <img id="weatherIcon"
+          src="https://cdn-icons-png.flaticon.com/512/869/869869.png"
+          alt="weather icon">
+
+        <h2 id="temperature">--°C</h2>
+
+        <h3 id="cityName">Search a City</h3>
+
+        <p id="weatherCondition">Weather Condition</p>
+
+        <div class="details">
+
+          <div class="box">
+            <h4>Wind</h4>
+            <p id="windSpeed">-- km/h</p>
+          </div>
+
+          <div class="box">
+            <h4>Time</h4>
+            <p id="time">--:--</p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <p class="error" id="error"></p>
+
+    </div>
+
+  </div>
+
+  <script src="weather.js"></script>
+
+</body>
+</html>
